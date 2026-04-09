@@ -1,0 +1,13 @@
+{
+  "name": "ivd-requirements-organizer",
+  "version": "1.0.0",
+  "description": "整理 IVD 医疗器械领域的模糊需求文档，转化为结构化的具体需求",
+  "keywords": ["ivd", "医疗器械", "医疗软件", "需求整理", "NMPA", "IVDR"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<your-username>/ivd-requirements-organizer"
+  },
+  "skills": {
+    "install": "SKILL.md already present - no additional steps required"
+  }
+}
